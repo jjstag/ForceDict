@@ -250,6 +250,7 @@ display: flex;
   max-height: 130px;
   overflow-y: scroll;
   flex-grow: 1;
+  scrollbar-color: gray transparent;
 }
 `;
   const style = document.createElement("style");
